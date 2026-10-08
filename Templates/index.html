@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Pokédex | Domů
+{% endblock %}
+
+{% block content %}
+
+    {# Banner stránky #}
+    {% include "components/banner.html" %}
+
+    <!-- Seznam Pokémonů -->
+    <section id="pokemon" class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center mb-4">
+                Pokémoni
+            </h2>
+
+            <div class="row g-4">
+
+                {# Projdeme všechny Pokémony z app.py #}
+                {% for p in pokemon %}
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card pokemon-card h-100 shadow-sm">
+
+                            <div class="card-body">
+
+                                <!-- Číslo Pokémona -->
+                                <small class="text-muted">
+                                    #{{ "%03d"|format(p.number) }}
+                                </small>
+
+                                <!-- Jméno Pokémona -->
+                                <h3 class="card-title mt-2">
+                                    {{ p.name }}
+                                </h3>
+
+                                <!-- Typ Pokémona -->
+                                <span class="badge bg-primary">
+                                    {{ p.type }}
+                                </span>
+
+                                <!-- Informace o Pokémonovi -->
+                                <div class="mt-4">
+
+                                    <p>
+                                        <strong>Výška:</strong>
+                                        {{ p.height }}
+                                    </p>
+
+                                    <p>
+                                        <strong>Váha:</strong>
+                                        {{ p.weight }}
+                                    </p>
+
+                                </div>
+
+                                <!-- Popis Pokémona -->
+                                <p class="card-text mt-3">
+                                    {{ p.description }}
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </section>
+
+{% endblock %}

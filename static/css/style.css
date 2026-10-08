@@ -1,0 +1,84 @@
+/* =========================
+   Obecné nastavení
+   ========================= */
+
+body {
+    background-color: #f8f9fa;
+}
+
+
+/* =========================
+   Banner
+ /* =========================
+   Banner
+   ========================= */
+
+.banner {
+    background: linear-gradient(135deg, #dc3545, #6f42c1);
+    color: white;
+}
+
+
+/* =========================
+   Pokémon karty
+   ========================= */
+
+.pokemon-card {
+    transition: transform 0.2s ease;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   Obrázky Pokémonů
+   ========================= */
+
+.pokemon-image {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin: 20px auto 0;
+}
+
+
+/* =========================
+   Informace o Pokémonovi
+   ========================= */
+
+.pokemon-card .card-body {
+    padding: 25px;
+}
+
+.pokemon-card .card-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.pokemon-card .badge {
+    font-size: 0.9rem;
+}
+
+.pokemon-card p {
+    line-height: 1.6;
+}
+
+
+/* =========================
+   Informace - výška a váha
+   ========================= */
+
+.pokemon-card .mt-4 p {
+    margin-bottom: 8px;
+}
+
+
+/* =========================
+   Popis Pokémona
+   ========================= */
+
+.pokemon-card .card-text {
+    color: #555;
+}

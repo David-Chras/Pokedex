@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Pokédex | O aplikaci
+{% endblock %}
+
+{% block content %}
+
+    {# Úvodní banner stránky #}
+    <section class="banner py-5">
+        <div class="container text-center">
+
+            <h1 class="display-4 fw-bold">
+                O aplikaci
+            </h1>
+
+            <p class="lead">
+                Poznej svět Pokémonů pomocí jednoduchého Pokédexu.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- Hlavní obsah -->
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-lg-9">
+
+                    <div class="card shadow-sm border-0">
+
+                        <div class="card-body p-4 p-md-5">
+
+                            <h2 class="mb-4">
+                                Co je Pokédex?
+                            </h2>
+
+                            <p>
+                                Pokédex je jednoduchá webová aplikace,
+                                která slouží k zobrazování informací
+                                o jednotlivých Pokémonech.
+                            </p>
+
+                            <p>
+                                U každého Pokémona můžeme zobrazit jeho
+                                číslo, jméno, typ, výšku, váhu a krátký
+                                popis.
+                            </p>
+
+
+                            <hr class="my-4">
+
+
+                            <h2 class="mb-4">
+                                Jak byla aplikace vytvořena?
+                            </h2>
+
+                            <p>
+                                Aplikace je vytvořena pomocí frameworku
+                                <strong>Flask</strong> v programovacím
+                                jazyce Python.
+                            </p>
+
+                            <p>
+                                Pro tvorbu webových stránek používá
+                                šablonovací systém <strong>Jinja2</strong>.
+                                Díky němu můžeme jednotlivé části stránky
+                                rozdělit do samostatných komponent.
+                            </p>
+
+                            <p>
+                                Vzhled aplikace je vytvořen pomocí
+                                <strong>Bootstrapu 5</strong> a vlastního
+                                CSS souboru.
+                            </p>
+
+
+                            <hr class="my-4">
+
+
+                            <h2 class="mb-4">
+                                Použité technologie
+                            </h2>
+
+                            <div class="row g-3">
+
+                                <div class="col-12 col-md-6">
+                                    <div class="card h-100 bg-light border-0">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                Python
+                                            </h5>
+
+                                            <p class="card-text">
+                                                Programovací jazyk použitý
+                                                pro backend aplikace.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-12 col-md-6">
+                                    <div class="card h-100 bg-light border-0">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                Flask
+                                            </h5>
+
+                                            <p class="card-text">
+                                                Webový framework pro vytvoření
+                                                celé aplikace.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-12 col-md-6">
+                                    <div class="card h-100 bg-light border-0">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                Jinja2
+                                            </h5>
+
+                                            <p class="card-text">
+                                                Šablonovací systém používaný
+                                                pro generování HTML stránek.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-12 col-md-6">
+                                    <div class="card h-100 bg-light border-0">
+                                        <div class="card-body">
+                                            <h5 class="card-title">
+                                                Bootstrap 5
+                                            </h5>
+
+                                            <p class="card-text">
+                                                CSS framework použitý pro
+                                                responzivní vzhled aplikace.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+
+                            <hr class="my-4">
+
+
+                            <h2 class="mb-4">
+                                Cíl aplikace
+                            </h2>
+
+                            <p>
+                                Cílem projektu je vytvořit přehledný
+                                a jednoduchý Pokédex, na kterém je možné
+                                procvičit práci s Flaskem, Jinja2,
+                                Bootstrapem a CSS.
+                            </p>
+
+                            <p class="mb-0">
+                                Aplikace je zároveň ukázkou toho, jak lze
+                                větší HTML stránku rozdělit na menší
+                                znovupoužitelné komponenty.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+{% endblock %}
