@@ -19,3 +19,6 @@ class User:
 
     def deaktivovat(self):
         self.__aktivni = False
+
+    def over_heslo(self, heslo):
+        return self.password == heslo
