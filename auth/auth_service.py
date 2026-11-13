@@ -10,7 +10,7 @@ class AuthService:
         return None
 
     def prihlas(self, email, heslo):
-        uzivatele = self.najdi_uzivatele(email)
+        uzivatel = self.najdi_uzivatele(email)
 
         if uzivatel is None:
             return None
