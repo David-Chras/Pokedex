@@ -1,5 +1,6 @@
-from flask import Flask, render_template
+from flask import Flask, render_template,session, redirect, url_for, request
 from auth import auth_bp
+from data_uzivatele import uzivatele
 
 app = Flask(__name__)
 
@@ -44,6 +45,11 @@ def index():
 @app.route("/about")
 def about():
     return render_template("about.html")
+@app.route("/admin")
+def admin():
+    if session.get("uzivatel_email")is None:
+        return redirect(url_for('auth.login'))
+    return render_template('admin.html', uzivatele=uzivatele)
 
 
 if __name__ == "__main__":
