@@ -1,0 +1,71 @@
+<!-- Dědění ze základní kostry base.html -->
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- ========================================== -->
+<!-- ZDE ZAČÍNÁ BANNER (HERO SECTION)          -->
+<!-- ========================================== -->
+<div class="p-5 mb-5 bg-warning rounded-4 text-dark text-center shadow-sm">
+    <div class="container-fluid py-3">
+        <h1 class="display-4 fw-bold">Vítejte ve světě Pokémonů! 🔴⚪</h1>
+        <p class="fs-4 col-md-10 mx-auto mt-3">
+            Tento projekt slouží jako základ pro tvůj budoucí Pokédex, evidenci chycených Pokémonů nebo vyhledávač statistik.
+        </p>
+        <a href="#" class="btn btn-danger btn-lg px-4 fw-bold mt-2 shadow">Prozkoumat Pokédex</a>
+    </div>
+</div>
+<!-- ========================================== -->
+<!-- ZDE KONČÍ BANNER                          -->
+<!-- ========================================== -->
+
+
+<!-- ========================================== -->
+<!-- ZDE ZAČÍNÁ HLAVNÍ ČÁST STRÁNKY (OBSAH)     -->
+<!-- ========================================== -->
+<section class="my-4">
+    <h2 class="fw-bold text-center mb-4">Populární Pokémoni</h2>
+
+    <!-- Bootstrap Mřížka (Grid system) se třemi sloupci -->
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+        <!-- Karta 1: Pikachu -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold fs-4">⚡ Pikachu</h5>
+                    <p class="card-text text-muted">Elektrický Pokémon. Ikonický maskot s vysokou rychlostí a silnými elektrickými útoky.</p>
+                    <span class="badge bg-warning text-dark px-3 py-2">Electric</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Karta 2: Charmander -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold fs-4">🔥 Charmander</h5>
+                    <p class="card-text text-muted">Ohnivý Pokémon. Na špičce jeho ocasu hoří plamen, který indikuje jeho životní sílu.</p>
+                    <span class="badge bg-danger px-3 py-2">Fire</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Karta 3: Bulbasaur -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold fs-4">🍃 Bulbasaur</h5>
+                    <p class="card-text text-muted">Travní / Jedovatý Pokémon. Od narození má na zádech semínko, které postupně roste.</p>
+                    <span class="badge bg-success px-3 py-2">Grass / Poison</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- ========================================== -->
+<!-- ZDE KONČÍ HLAVNÍ ČÁST STRÁNKY             -->
+<!-- ========================================== -->
+
+{% endblock %}

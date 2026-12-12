@@ -1,0 +1,287 @@
+/* =================================================================== */
+/* VLASTNÍ BAREVNÁ PALETA A GLOBÁLNÍ NASTAVENÍ                         */
+/* =================================================================== */
+
+:root {
+    --poke-red: #E3350D;
+    --poke-dark-red: #B3280B;
+    --poke-blue: #2A75BB;
+    --poke-yellow: #FFCB05;
+}
+
+/* Třída pro centrování obsahu na střed s maximální šířkou */
+.container-centered {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.bg-poke-red {
+    background-color: var(--poke-red) !important;
+}
+
+.text-poke-blue {
+    color: var(--poke-blue) !important;
+}
+
+/* =================================================================== */
+/* STYLY PRO NAVIGACI A BANNER                                         */
+/* =================================================================== */
+
+.pokemon-banner {
+    background: linear-gradient(135deg, var(--poke-red) 0%, var(--poke-dark-red) 100%);
+    border-bottom: 5px solid var(--poke-yellow);
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Mini ikona Pokeballu vedle loga */
+.pokeball-icon {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    background: linear-gradient(to bottom, #ff1c1c 50%, #ffffff 50%);
+    border-radius: 50%;
+    border: 2px solid #000;
+    position: relative;
+}
+
+.pokeball-icon::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 6px;
+    height: 6px;
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 50%;
+}
+
+/* =================================================================== */
+/* STYLY PRO KARTY POKÉMONŮ                                            */
+/* =================================================================== */
+
+.pokemon-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border-radius: 16px;
+    background-color: #ffffff;
+}
+
+/* Animace při najetí myší na kartu */
+.pokemon-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.pokemon-img-container {
+    background-color: #f8f9fa;
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pokemon-img {
+    max-height: 105px;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.pokemon-card:hover .pokemon-img {
+    transform: scale(1.1);
+}
+
+/* =================================================================== */
+/* PATIČKA                                                             */
+/* =================================================================== */
+
+.footer-poke {
+    background-color: #1a1a1a !important;
+}
+
+/* =================================================================== */
+/* STYLY PRO PŘIHLAŠOVACÍ FORMULÁŘ (LOGIN)                            */
+/* =================================================================== */
+
+.login-wrapper {
+    min-height: calc(100vh - 160px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1rem;
+    background-color: #f4f6f9;
+}
+
+.login-card {
+    max-width: 440px;
+    width: 100%;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 3px solid var(--poke-yellow);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.login-header {
+    background: linear-gradient(135deg, var(--poke-red) 0%, var(--poke-dark-red) 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    position: relative;
+}
+
+.login-pokeball-badge {
+    margin-bottom: 0.75rem;
+}
+
+/* Větší Pokeball ikona do hlavičky formuláře */
+.pokeball-icon-large {
+    display: inline-block;
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(to bottom, #ff1c1c 50%, #ffffff 50%);
+    border-radius: 50%;
+    border: 3px solid #000;
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.pokeball-icon-large::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    background-color: #fff;
+    border: 3px solid #000;
+    border-radius: 50%;
+}
+
+.login-header h2 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.login-header p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.login-form {
+    padding: 2rem 1.75rem 1.5rem 1.75rem;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #e1e5eb;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    box-sizing: border-box;
+}
+
+.form-control:focus {
+    border-color: var(--poke-blue);
+    box-shadow: 0 0 0 3px rgba(42, 117, 187, 0.2);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1.5rem;
+}
+
+.forgot-password {
+    color: var(--poke-blue);
+    font-size: 0.875rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.forgot-password:hover {
+    color: var(--poke-dark-red);
+    text-decoration: underline;
+}
+
+/* Hlavní Pokémon tlačítko */
+.btn-poke-submit {
+    width: 100%;
+    padding: 0.85rem;
+    background-color: var(--poke-red);
+    color: #ffffff;
+    border: 2px solid var(--poke-yellow);
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: background-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+    box-shadow: 0 4px 10px rgba(227, 53, 13, 0.3);
+}
+
+.btn-poke-submit:hover {
+    background-color: var(--poke-dark-red);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(179, 40, 11, 0.4);
+}
+
+.btn-poke-submit:active {
+    transform: translateY(0);
+}
+
+/* Spodní odkaz na registraci */
+.login-footer {
+    text-align: center;
+    padding: 1rem 1.75rem;
+    background-color: #f8f9fa;
+    border-top: 1px solid #eee;
+}
+
+.login-footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.login-footer a {
+    color: var(--poke-blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    color: var(--poke-red);
+    text-decoration: underline;
+}

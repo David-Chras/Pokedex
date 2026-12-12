@@ -1,0 +1,106 @@
+<!-- Dědění ze základní kostry base.html -->
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- ========================================== -->
+<!-- ZDE ZAČÍNÁ BANNER STRÁNKY O PROJEKTU      -->
+<!-- ========================================== -->
+<div class="p-5 mb-5 bg-dark text-white rounded-4 text-center shadow-sm">
+    <div class="container-fluid py-2">
+        <h1 class="display-5 fw-bold text-warning">📖 O Projektu Pokémon App</h1>
+        <p class="fs-5 col-md-8 mx-auto mt-3 text-light">
+            Vše, co potřebuješ vědět o vývoji této aplikace, použitých technologiích a plánech do budoucna.
+        </p>
+    </div>
+</div>
+<!-- ========================================== -->
+<!-- ZDE KONČÍ BANNER STRÁNKY O PROJEKTU        -->
+<!-- ========================================== -->
+
+
+<!-- ========================================== -->
+<!-- ZDE ZAČÍNÁ HLAVNÍ OBSAHOVÁ ČÁST           -->
+<!-- ========================================== -->
+<div class="row g-4">
+
+    <!-- Levý sloupec: Cíl projektu a popis -->
+    <div class="col-lg-7">
+        <div class="card h-100 shadow-sm border-0 p-4">
+            <h2 class="fw-bold text-danger mb-3">Cíl Projektu</h2>
+            <p>
+                Tento webový projekt vznikl jako modulární základ pro aplikaci zaměřenou na svět Pokémonů.
+                Hlavní myšlenkou je vytvořit přehledné prostředí pro vyhledávání, filtrování a správu informací o jednotlivých Pokémonech.
+            </p>
+            <p>
+                Díky využití mikroframeworku <strong>Flask</strong> a šablonovacího systému <strong>Jinja2</strong> je kód rozdělen do přehledných samostatných komponent, což umožňuje snadné rozšiřování o nové funkce bez nutnosti zásahu do celkové struktury webu.
+            </p>
+
+            <hr class="my-4">
+
+            <h3 class="fw-bold fs-4 mb-3">Použité technologie</h3>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex align-items-center">
+                    <span class="badge bg-primary rounded-pill me-3">Backend</span>
+                    Python 3 & Flask (Mikro-framework)
+                </li>
+                <li class="list-group-item d-flex align-items-center">
+                    <span class="badge bg-warning text-dark rounded-pill me-3">Šablony</span>
+                    Jinja2 (Dědičnost a vkládání šablon)
+                </li>
+                <li class="list-group-item d-flex align-items-center">
+                    <span class="badge bg-info text-dark rounded-pill me-3">Frontend</span>
+                    Bootstrap 5 (Responsive CSS mřížka & UI prvky)
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Pravý sloupec: Plány do budoucna (Roadmap) -->
+    <div class="col-lg-5">
+        <div class="card h-100 shadow-sm border-0 p-4 bg-white">
+            <h2 class="fw-bold text-dark mb-3">🚀 Plány do budoucna</h2>
+            <p class="text-muted">Funkce, které do aplikace postupně přibudou:</p>
+
+            <div class="timeline">
+                <div class="d-flex mb-3">
+                    <div class="me-3 fs-3">🔍</div>
+                    <div>
+                        <h5 class="fw-bold mb-1">Integrace PokéAPI</h5>
+                        <p class="text-muted small mb-0">Načítání reálných dat o Pokémonech přímo z externího rozhraní.</p>
+                    </div>
+                </div>
+
+                <div class="d-flex mb-3">
+                    <div class="me-3 fs-3">👤</div>
+                    <div>
+                        <h5 class="fw-bold mb-1">Uživatelské účty</h5>
+                        <p class="text-muted small mb-0">Možnost registrace, přihlášení a ukládání oblíbených Pokémonů.</p>
+                    </div>
+                </div>
+
+                <div class="d-flex mb-3">
+                    <div class="me-3 fs-3">⚔️</div>
+                    <div>
+                        <h5 class="fw-bold mb-1">Kalkulátor zápasů</h5>
+                        <p class="text-muted small mb-0">Porovnání typových výhod a nevýhod mezi jednotlivými Pokémony.</p>
+                    </div>
+                </div>
+
+                <div class="d-flex">
+                    <div class="me-3 fs-3">💾</div>
+                    <div>
+                        <h5 class="fw-bold mb-1">Databáze (SQLite)</h5>
+                        <p class="text-muted small mb-0">Ukládání uživatelských týmových sestav přímo do databáze.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- ========================================== -->
+<!-- ZDE KONČÍ HLAVNÍ OBSAHOVÁ ČÁST            -->
+<!-- ========================================== -->
+
+{% endblock %}

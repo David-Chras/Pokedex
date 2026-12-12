@@ -1,0 +1,58 @@
+<!-- ========================================== -->
+<!-- ZDE ZAČÍNÁ SAMOSTATNÉ NAVIGAČNÍ MENU       -->
+<!-- ========================================== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger shadow-sm">
+    <div class="container">
+        <!-- Logo a název webu -->
+        <a class="navbar-brand fw-bold fs-4" href="/">
+            ⚡ Pokémon App
+        </a>
+
+        <!-- Tlačítko pro mobilní menu (hamburger icon) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Odkazy v menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto fs-5">
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Domů</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Pokédex</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/about">O projektu</a>
+                </li>
+
+                {% if session.get("uzivatel_email") is not none %}
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="auth/profile">Profil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="auth/logout">Odhlásit se</a>
+                    </li>
+
+                    {% if session.get("uzivatel_role") == "admin" %}
+                        <li class="nav-item">
+                            <a class="nav-link" href="/admin">admin</a>
+                        </li>
+                    {% endif %}
+
+                {% else %}
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="auth/login">Přihlásit se</a>
+                    </li>
+
+                {% endif %}
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- ========================================== -->
+<!-- ZDE KONČÍ NAVIGAČNÍ MENU                  -->
+<!-- ========================================== -->
